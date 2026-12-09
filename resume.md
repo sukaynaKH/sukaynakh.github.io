@@ -3,6 +3,17 @@
 
 <div class="timeline">
 
+
+  <div class="timeline-item">
+    <span class="timeline-dot"></span>
+    <div class="timeline-header">
+      <span class="timeline-org">Centre for Democratic Resilience • University of Oxford</span>
+      <span class="timeline-role">Postdoctoral Research Fellow</span>
+      <span class="timeline-dates">December 2026 – Present</span>
+    </div>
+    <div class="timeline-meta">Oxford, UK</div>
+  </div>
+  
   <div class="timeline-item">
     <span class="timeline-dot"></span>
     <div class="timeline-header">
@@ -141,9 +152,9 @@
   <div class="timeline-item">
     <span class="timeline-dot"></span>
     <div class="timeline-header">
-      <span class="timeline-org">University of Konstanz • Expected Nov 2026</span>
-      <span class="timeline-role">PhD Candidate</span>
-      <span class="timeline-dates">October 2022 – September 2026</span>
+      <span class="timeline-org">University of Konstanz</span>
+      <span class="timeline-role">PhD Political Science (Dr. rer. pol.) • Summa Cum Laude</span>
+      <span class="timeline-dates">October 2022 – November 2026</span>
     </div>
     <div class="timeline-meta">Konstanz, Germany</div>
     <div class="timeline-desc">Comparative Politics, Science Studies, Computational Methods. Title: "Under Pressure: A New Age of Science in Autocracies". Committee: Nils B. Weidmann; David Garcia; Anja Neundorf.</div>
