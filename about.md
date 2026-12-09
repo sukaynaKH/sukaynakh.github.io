@@ -35,10 +35,12 @@
   </div>
 </div>
 
-Welcome! I am a computational social scientist and incoming postdoctoral fellow at the University of Oxford. I study science systems and information flows in comparative contexts using interdisciplinary approaches.
+Welcome! I am a Postdoctoral Research Fellow in Computational Social Science at the Centre for Democratic Resilience, University of Oxford. I am also affiliated with the Centre for Advanced Social Science Methods and the Oxford Social Media Observatory. My research examines the politics of science, education and information, combining computational text analysis, survey experiments, inferential network analysis, and big data methods.
 
-In my doctoral thesis, I investigate political communication about science and technology policy, public trust in science and scientists, and the consequences of democratic backsliding on research collaboration networks. I am also interested in the politics of higher education, rise of science populism, and erosion of epistemic authority in the age of AI. My research employs a toolkit of computational methods, including natural language processing (traditional/LLMs), network science, data mining, and causal inference, although I have a soft spot for survey experiments.
+My work has three interconnected strands. The first strand, on science, looks at how rising authoritarianism influences elite communication, public perceptions, and academic behaviour in comparative perspectives. The second, on education, looks at the politics of higher education, including how hostile rhetoric about universities is mainstreamed, and how it can signal threats to academic freedom. The third, on information, looks at how science politicisation interacts with the politics of AI to weaken epistemic authority. 
 
-I work with Python, R, SQL, Bash (often), Javascript, HTML/CSS (less often), Rust and Go (learning). 
+In November 2026, I received my PhD in Political Science from the University of Konstanz, while based at the Cluster of Excellence "The Politics of Inequality". My thesis examined political communication about science and technology policy, public trust in science and scientists, and the effects of democratic backsliding on scientific networks. 
 
-In my free time, I enjoy strength training, boxing, hiking, skiing, and volunteering at the local independent cinema. In an early life, I qualified as a legal advisor in the UK.
+I work with Python, R, SQL, Bash (often), Javascript, HTML/CSS (less often), Rust and Go (still learning). 
+
+In my free time, I enjoy strength training, boxing, hiking, skiing, and volunteering at the local independent cinema. In an early life, I qualified as a legal advisor.
