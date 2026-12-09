@@ -39,7 +39,7 @@ Welcome! I am a Postdoctoral Research Fellow in Computational Social Science at 
 
 My work has three interconnected strands. The first strand, on science, looks at how rising authoritarianism influences elite communication, public perceptions, and academic behaviour in comparative perspectives. The second, on education, looks at the politics of higher education, including how hostile rhetoric about universities is mainstreamed, and how it can signal threats to academic freedom. The third, on information, looks at how science politicisation interacts with the politics of AI to weaken epistemic authority. 
 
-In November 2026, I received my PhD in Political Science from the University of Konstanz, while based at the Cluster of Excellence "The Politics of Inequality". My thesis examined political communication about science and technology policy, public trust in science and scientists, and the effects of democratic backsliding on scientific networks. 
+In November 2026, I received my PhD in Political Science (summa cum laude) from the University of Konstanz. My thesis examined political communication about science and technology policy, public trust in science and scientists, and the effects of democratic backsliding on scientific networks. My work was funded and supported by the Cluster of Excellence "The Politics of Inequality". 
 
 I work with Python, R, SQL, Bash (often), Javascript, HTML/CSS (less often), Rust and Go (still learning). 
 
